@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de clientes 2.1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="titulo">Cadastro de clientes</h1>
+        <h2 id="subtitulo"><i>Agora utilizando um novo sistema</i></h2>
+    </header>
+    <main>
+        <!--<form action="post">-->
+            <label for="nome">Seu nome:</label>
+            <input type="text" placeholder="Nome" id="inputNome">
+            <label for="email">Seu e-mail:</label>
+            <input type="text" placeholder="E-mail" id="inputEmail">
+            <button type="submit" id="cadastrar">Cadastrar usuário</button>
+        <!--</form>-->
+        <hr>
+        <section>
+            <ul id="contasCadastradas">
+            </ul>
+        </section>
+    </main>
+    <script type="module" src="/js/app.js"></script>
+</body>
+</html>
